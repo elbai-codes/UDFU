@@ -16,5 +16,3 @@ if [[ "$input2" != /* ]]; then
 fi
 echo "Brace up, you might need your password for this one!"
 sudo dd if="$input" of="$input2" bs=4M status=progress conv=fsync
-echo "Done!"
-exit 0
